@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SoundWave Audio — Products</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Mahbubur Rahman Akib | Student ID: 2320606 | MIS 455 Midterm -->
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <div class="waveform">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+        SOUNDWAVE
+        <small>AUDIO CO.</small>
+      </a>
+      <nav class="navbar">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+      <span class="cart-pill" id="cartCount">Cart (0)</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <h1>Our Collection</h1>
+      <p>
+        Six products, one philosophy: tune for the music first. Browse over-ear, on-ear, and
+        true-wireless options built around the same lab-tested driver technology.
+      </p>
+    </section>
+
+    <section>
+      <div class="section-heading">
+        <span class="eyebrow">Catalog</span>
+        <h2>Find your fit</h2>
+        <p>
+          Every product ships with a 30-day return window and our two-year repairability
+          warranty. Prices are shown in USD.
+        </p>
+      </div>
+
+      <!-- PRODUCT GRID — display:grid -->
+      <div class="product-grid">
+
+        <div class="product-card">
+          <img src="https://picsum.photos/seed/sw-aria/400/300" alt="Aria Over-Ear headphones in matte black" />
+          <div class="product-body">
+            <span class="product-tag">Bestseller</span>
+            <h3>Aria Over-Ear</h3>
+            <p>Studio-tuned closed-back headphones with 40-hour battery life and plush memory-foam pads.</p>
+            <div class="price-row">
+              <span class="price">$179</span>
+              <button class="add-btn" onclick="addToCart(this, 'Aria Over-Ear')">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="https://picsum.photos/seed/sw-drift/400/301" alt="Drift true wireless earbuds in charging case" />
+          <div class="product-body">
+            <span class="product-tag">New</span>
+            <h3>Drift Wireless Earbuds</h3>
+            <p>Compact true-wireless earbuds with active noise cancellation and IPX5 sweat resistance.</p>
+            <div class="price-row">
+              <span class="price">$129</span>
+              <button class="add-btn" onclick="addToCart(this, 'Drift Wireless Earbuds')">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="https://picsum.photos/seed/sw-forge/400/302" alt="Forge on-ear headphones for studio monitoring" />
+          <div class="product-body">
+            <span class="product-tag">Studio</span>
+            <h3>Forge Monitor Cans</h3>
+            <p>Wired reference headphones built for mixing engineers who need a flat, honest response.</p>
+            <div class="price-row">
+              <span class="price">$149</span>
+              <button class="add-btn" onclick="addToCart(this, 'Forge Monitor Cans')">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="https://picsum.photos/seed/sw-halo/400/303" alt="Halo open-back headphones" />
+          <div class="product-body">
+            <span class="product-tag">Audiophile</span>
+            <h3>Halo Open-Back</h3>
+            <p>Open-back design for a wider soundstage — best for quiet rooms and critical listening.</p>
+            <div class="price-row">
+              <span class="price">$219</span>
+              <button class="add-btn" onclick="addToCart(this, 'Halo Open-Back')">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="https://picsum.photos/seed/sw-nimbus/400/304" alt="Nimbus travel headphones folded flat" />
+          <div class="product-body">
+            <span class="product-tag">Travel</span>
+            <h3>Nimbus Travel ANC</h3>
+            <p>Foldable noise-cancelling headphones built for flights, with a 45-hour battery.</p>
+            <div class="price-row">
+              <span class="price">$199</span>
+              <button class="add-btn" onclick="addToCart(this, 'Nimbus Travel ANC')">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="https://picsum.photos/seed/sw-pulse/400/305" alt="Pulse sport earbuds with ear hooks" />
+          <div class="product-body">
+            <span class="product-tag">Sport</span>
+            <h3>Pulse Sport Buds</h3>
+            <p>Secure ear-hook earbuds rated IPX7, built to survive sweat, rain, and dropped calls.</p>
+            <div class="price-row">
+              <span class="price">$99</span>
+              <button class="add-btn" onclick="addToCart(this, 'Pulse Sport Buds')">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <p class="cart-note" id="cartNote">Add a product above to see it here.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <h3>SoundWave Audio</h3>
+        <p>Headphones and earbuds tuned by working musicians, not marketing decks.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Reach Us</h3>
+        <p>hello@soundwaveaudio.example</p>
+        <p>+880 1XXX-XXXXXX</p>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 SoundWave Audio. Built for MIS 455.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

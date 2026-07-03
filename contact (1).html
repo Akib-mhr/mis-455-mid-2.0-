@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SoundWave Audio — Contact Us</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Mahbubur Rahman Akib | Student ID: 2320606 | MIS 455 Midterm -->
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <div class="waveform">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+        SOUNDWAVE
+        <small>AUDIO CO.</small>
+      </a>
+      <nav class="navbar">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+      <span class="cart-pill" id="cartCount">Cart (0)</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <h1>Get in Touch</h1>
+      <p>
+        Questions about an order, a warranty claim, or just want advice on which pair fits your
+        setup? Our support team replies within one business day.
+      </p>
+    </section>
+
+    <section>
+      <div class="section-heading">
+        <span class="eyebrow">Support</span>
+        <h2>We'd love to hear from you</h2>
+        <p>
+          Fill out the form and we'll route it to the right person on the team — sales, repairs,
+          or general questions. You can also reach us directly using the details on the right.
+        </p>
+      </div>
+
+      <!-- CONTACT LAYOUT — flex -->
+      <div class="contact-wrap">
+        <form class="contact-form" id="contactForm">
+          <h3>Send us a message</h3>
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Mahbubur Rahman Akib" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us what you need help with..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" onclick="sendMessage(event)">Send Message</button>
+          <p id="formStatus"></p>
+        </form>
+
+        <div class="contact-info">
+          <h3>Contact Details</h3>
+          <div class="info-row">
+            <span class="label">Email</span>
+            support@soundwaveaudio.example
+          </div>
+          <div class="info-row">
+            <span class="label">Phone</span>
+            +880 1XXX-XXXXXX
+          </div>
+          <div class="info-row">
+            <span class="label">Studio &amp; Showroom</span>
+            House 12, Road 5, Dhanmondi, Dhaka, Bangladesh
+          </div>
+          <div class="info-row">
+            <span class="label">Support Hours</span>
+            Sunday – Thursday, 10 AM – 6 PM
+          </div>
+          <img src="https://picsum.photos/seed/soundwave-showroom/500/280" alt="SoundWave Audio showroom interior" />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <h3>SoundWave Audio</h3>
+        <p>Headphones and earbuds tuned by working musicians, not marketing decks.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Reach Us</h3>
+        <p>hello@soundwaveaudio.example</p>
+        <p>+880 1XXX-XXXXXX</p>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 SoundWave Audio. Built for MIS 455.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
